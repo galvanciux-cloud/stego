@@ -1,3 +1,7 @@
+"""Aplicación de esteganografía LSB para ocultar y extraer TXT en PNG."""
+__version__ = "1.0.0"
+__author__ = "Pablo Galván García"
+
 from pathlib import Path
 import struct
 import tkinter as tk
