@@ -1,4 +1,5 @@
 # Esteganografía LSB (TXT ↔ PNG)
+![Captura de la interfaz de StegoApp](assets/esteo.png)
 
 Aplicación de escritorio en Python con interfaz gráfica (`tkinter`) que permite ocultar archivos de texto (`.txt`, `.env`, `.log`, `.md`) dentro de imágenes PNG mediante esteganografía **LSB (Least Significant Bit)**, así como realizar el proceso inverso para recuperar el archivo original.
 
